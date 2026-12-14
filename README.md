@@ -16,7 +16,7 @@ I build backend applications with C# and .NET. I started with desktop and consol
 
 ## 🚧 Featured Project: Prompt Challenge
 
-A coding practice platform where AI generates challenges and evaluates the answers. *(In development, private repository)*
+A coding practice platform where AI generates challenges and evaluates the answers. *(In development)* · [View repository](https://github.com/hasancangz/PromptChallenge)
 
 - Separate AI "producer" and "evaluator" steps with structured JSON scoring and feedback (Gemini API)
 - ASP.NET Core Identity, email verification, JWT and device-based refresh tokens
