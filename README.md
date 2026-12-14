@@ -63,6 +63,10 @@ A coding practice platform where AI generates challenges and evaluates the answe
 ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
 ![Visual Studio](https://img.shields.io/badge/Visual%20Studio-5C2D91?style=for-the-badge)
 
+**Auth & Security:** Authentication & Authorization (roles, claims) · JWT · Refresh Token Rotation · Cookies & Sessions · Rate Limiting
+
+**Web API:** Middleware & Filters · Global Exception Handling · Caching · Pagination, Filtering & Sorting · API Versioning
+
 **Concepts:** SOLID · GoF Design Patterns · Clean Architecture · Repository & Unit of Work
 
 ---
