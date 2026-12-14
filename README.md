@@ -43,7 +43,7 @@ A coding practice platform where AI generates challenges and evaluates the answe
 
 **Data**
 
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge)
+![SQL Server](https://img.shields.io/badge/SQL%20Server-CC2927?style=for-the-badge)
 ![EF Core](https://img.shields.io/badge/EF%20Core-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
 ![ADO.NET](https://img.shields.io/badge/ADO.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
 
@@ -60,6 +60,7 @@ A coding practice platform where AI generates challenges and evaluates the answe
 
 ![Git](https://img.shields.io/badge/Git-F05033?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
 ![Visual Studio](https://img.shields.io/badge/Visual%20Studio-5C2D91?style=for-the-badge)
 
 **Concepts:** SOLID · GoF Design Patterns · Clean Architecture · Repository & Unit of Work
